@@ -1,0 +1,36 @@
+nezha-Celine
+
+Celine branding and distribution maintained by dearceline (2026).
+
+This distribution contains code derived from:
+
+1. nezha-BITJEBE, by BITJEBE, based on upstream tag v1.1.7.
+   https://github.com/BITJEBE/nezha-BITJEBE
+   Upstream project owner: BITJEBE.
+   The upstream README also credits Claude for AI-assisted development.
+
+2. nezha-dash-v1, by Akizon77, the original theme credited upstream.
+   https://github.com/Akizon77/nezha-dash-v1
+
+3. Komari Monitor, credited by the upstream project as the monitoring backend.
+   https://github.com/komari-monitor/komari
+
+The upstream Apache License, Version 2.0 is preserved in LICENSE.
+Existing third-party copyright notices in bundled libraries remain intact.
+Third-party components retain their own applicable licenses.
+
+Changes from upstream v1.1.7 through the supplied local v1.2.3 baseline:
+- Mobile-compatible HTTP request timeouts using AbortController and timers.
+- Metric query fallback to common:getRecords on failure or empty data.
+- Long-range monitor history normalization, aggregation and date axes.
+- Bounded retries for empty long-range responses.
+- Explicit period changes activate queries in custom dual-view layouts.
+
+Celine branding changes (2026-12-02):
+- Theme/package metadata, footer, default page and PWA names, repository links.
+- Theme settings save namespace changed to nezha-Celine.
+- Celine installation documentation and release package naming.
+- LICENSE and NOTICE added to the redistributed theme package.
+
+The v1.1.7 fetchService logic and the supplied v1.2.3 monitoring behavior are
+preserved. This NOTICE does not change or replace the terms of any license.
